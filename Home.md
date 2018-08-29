@@ -6,13 +6,13 @@ Ticker is a summary of information about the current status of an exchange.
 
 ### Overview
 
-The Public API can be accessed under `/api/v1/Ticker/<market>`, e.g, production is `https://alladin.io/api/v1/Ticker/BTC-LTC`
+The Public API can be accessed under `/api/v1/ticker/<market>`, e.g, production is `https://alladin.io/api/v1/ticker/BTC-LTC`
 
 An HTTP GET request method should be used to fetch data.
 
 ### HTTP Request
 
-`GET /api/v1/Ticker/<market>`
+`GET /api/v1/ticker/<market>`
 
 ## Available Markets
 ### EURO Markets
