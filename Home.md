@@ -28,7 +28,7 @@ An HTTP GET request method should be used to fetch data.
 ### BTC Markets 
 | Markets        | Description          
 | ------------- |:-------------:|
-| BTC-LTC      | Euro - Litecoin Market |
-| BTC-DGB      | Euro - Digibyte Market     |
-| BTC-DOGE | Euro - Dogecoin Market      |
-| BTC-RVN | Euro - Ravencoin Market      |
+| BTC-LTC      | Bitcoin - Litecoin Market |
+| BTC-DGB      | Bitcoin - Digibyte Market     |
+| BTC-DOGE | Bitcoin - Dogecoin Market      |
+| BTC-RVN | Bitcoin - Ravencoin Market      |
