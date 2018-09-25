@@ -14,12 +14,12 @@ An HTTP GET request method should be used to fetch data.
 
 `GET /api/v1/ticker/<market>`
 
-### Example Response
+### Example Response Of EUR-BTC
 `{
-   "high":"0.00000000",
-   "last_price":"0.00000000",
-   "low":"0.00000000",
-   "trade_vol":"0.00000000 LTC"
+   "high":"5070.12000000",
+   "last_price":"5060.00000000",
+   "low":"5010.23000000",
+   "trade_vol":"0.64760000 BTC"
 }`
 
 ## Available Markets
