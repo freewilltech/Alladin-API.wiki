@@ -14,6 +14,14 @@ An HTTP GET request method should be used to fetch data.
 
 `GET /api/v1/ticker/<market>`
 
+### RESOPONSE
+`{
+   "high":"0.00000000",
+   "last_price":"0.00000000",
+   "low":"0.00000000",
+   "trade_vol":"0.00000000 LTC"
+}`
+
 ## Available Markets
 ### EURO Markets
 
