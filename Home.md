@@ -32,6 +32,7 @@ An HTTP GET request method should be used to fetch data.
 | EUR-DGB | Euro - Digibyte       |
 | EUR-DOGE | Euro - Dogecoin       |
 | EUR-RVN | Euro - Ravencoin  |
+| EUR-XEM | Euro - NewEconomyMovement |
 
 ### BTC Markets 
 | Markets        | Description          
@@ -40,3 +41,4 @@ An HTTP GET request method should be used to fetch data.
 | BTC-DGB      | Bitcoin - Digibyte      |
 | BTC-DOGE | Bitcoin - Dogecoin       |
 | BTC-RVN | Bitcoin - Ravencoin       |
+| BTC-XEM | Bitcoin - NewEconomyMovement |
